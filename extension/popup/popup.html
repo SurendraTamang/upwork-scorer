@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup">
+    <div class="header">
+      <h1>Upwork Scorer</h1>
+      <span class="version">v1.0</span>
+    </div>
+
+    <div class="usage-section">
+      <div class="usage-bar-container">
+        <div class="usage-bar" id="usage-bar"></div>
+      </div>
+      <p class="usage-text" id="usage-text">Loading...</p>
+    </div>
+
+    <div class="toggle-section">
+      <label class="toggle">
+        <input type="checkbox" id="enabled-toggle" checked>
+        <span class="slider"></span>
+      </label>
+      <span class="toggle-label">Auto-score jobs</span>
+    </div>
+
+    <div class="links">
+      <a href="https://upwork-scorer.pages.dev" target="_blank">Learn more</a>
+      <span class="divider">|</span>
+      <a href="#" id="clear-cache">Clear cache</a>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

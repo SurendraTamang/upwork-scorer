@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "total_jobs_analyzed": 179525
+  },
+  "fixed": {
+    "admin": {
+      "p25": 50.0,
+      "median": 120.0,
+      "p75": 462.5,
+      "count": 66
+    },
+    "data": {
+      "p25": 16.25,
+      "median": 32.5,
+      "p75": 437.5,
+      "count": 8
+    },
+    "data-entry": {
+      "p25": 100.0,
+      "median": 125.0,
+      "p75": 200.0,
+      "count": 60
+    },
+    "design": {
+      "p25": 23.75,
+      "median": 100.0,
+      "p75": 312.5,
+      "count": 30
+    },
+    "general": {
+      "p25": 30.0,
+      "median": 100.0,
+      "p75": 400.0,
+      "count": 68928
+    },
+    "marketing": {
+      "p25": 50.0,
+      "median": 150.0,
+      "p75": 500.0,
+      "count": 61
+    },
+    "mobile": {
+      "p25": 100.0,
+      "median": 650.0,
+      "p75": 2000.0,
+      "count": 40
+    },
+    "programming": {
+      "p25": 100.0,
+      "median": 200.0,
+      "p75": 500.0,
+      "count": 41
+    },
+    "translation": {
+      "p25": 10.0,
+      "median": 33.5,
+      "p75": 97.0,
+      "count": 6
+    },
+    "video": {
+      "p25": 16.25,
+      "median": 100.0,
+      "p75": 237.5,
+      "count": 20
+    },
+    "web-dev": {
+      "p25": 17.5,
+      "median": 100.0,
+      "p75": 925.0,
+      "count": 22
+    },
+    "writing": {
+      "p25": 50.0,
+      "median": 100.0,
+      "p75": 400.0,
+      "count": 19
+    }
+  },
+  "hourly": {
+    "general": {
+      "min_rate": {
+        "p25": 7.0,
+        "median": 12.0,
+        "p75": 20.0,
+        "count": 72083
+      },
+      "max_rate": {
+        "p25": 15.0,
+        "median": 30.0,
+        "p75": 45.0,
+        "count": 72040
+      },
+      "count": 72083
+    }
+  }
+}

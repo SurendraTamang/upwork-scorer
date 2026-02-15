@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upwork Job Scorer - Score Jobs 0-100 Before You Apply</title>
+    <meta name="description" content="Chrome extension that scores Upwork jobs 0-100 using data from 180K+ analyzed jobs. See client quality, budget fairness, and red flags instantly.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">Upwork Scorer</a>
+            <div class="nav-links">
+                <a href="#how-it-works">How It Works</a>
+                <a href="#features">Features</a>
+                <a href="#waitlist" class="btn btn-primary btn-sm">Join Waitlist</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <span class="badge">Built from 180K+ Real Jobs</span>
+            <h1>Stop Wasting Proposals on Bad Jobs</h1>
+            <p class="hero-subtitle">A Chrome extension that scores every Upwork job 0-100 so you know which ones are worth your time — before you write a single word.</p>
+            <a href="#waitlist" class="btn btn-primary btn-large">Get Early Access</a>
+            <div class="hero-stats">
+                <div class="stat"><span class="stat-number">180K+</span><span class="stat-label">Jobs Analyzed</span></div>
+                <div class="stat"><span class="stat-number">5</span><span class="stat-label">Quality Signals</span></div>
+                <div class="stat"><span class="stat-number">< 1s</span><span class="stat-label">Per Score</span></div>
+            </div>
+        </div>
+    </header>
+
+    <section class="score-demo">
+        <div class="container">
+            <div class="demo-card">
+                <div class="demo-header">
+                    <div class="demo-score" style="color: #14a800">82</div>
+                    <div class="demo-grade" style="background: rgba(20,168,0,0.12); color: #14a800">Grade A</div>
+                </div>
+                <div class="demo-bars">
+                    <div class="demo-bar-row">
+                        <span>Client Quality</span>
+                        <div class="demo-bar"><div class="demo-fill" style="width:85%;background:#14a800"></div></div>
+                        <span class="demo-val">85</span>
+                    </div>
+                    <div class="demo-bar-row">
+                        <span>Budget Fairness</span>
+                        <div class="demo-bar"><div class="demo-fill" style="width:78%;background:#14a800"></div></div>
+                        <span class="demo-val">78</span>
+                    </div>
+                    <div class="demo-bar-row">
+                        <span>Competition</span>
+                        <div class="demo-bar"><div class="demo-fill" style="width:90%;background:#14a800"></div></div>
+                        <span class="demo-val">90</span>
+                    </div>
+                    <div class="demo-bar-row">
+                        <span>Client Activity</span>
+                        <div class="demo-bar"><div class="demo-fill" style="width:70%;background:#14a800"></div></div>
+                        <span class="demo-val">70</span>
+                    </div>
+                    <div class="demo-bar-row">
+                        <span>Red Flags</span>
+                        <div class="demo-bar"><div class="demo-fill" style="width:95%;background:#14a800"></div></div>
+                        <span class="demo-val">95</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <h2>How It Works</h2>
+            <p class="section-subtitle">Three steps to smarter proposals</p>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h4>Install Extension</h4>
+                    <p>Add to Chrome in one click. Works on all Upwork job pages.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h4>Browse Jobs</h4>
+                    <p>Score badges appear automatically on job listings. Click for full breakdown.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h4>Apply Smart</h4>
+                    <p>Focus your proposals on A and B grade jobs. Skip the time-wasters.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <div class="container">
+            <h2>What Gets Scored</h2>
+            <p class="section-subtitle">Five signals, weighted by what actually matters</p>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-weight">30%</div>
+                    <h4>Client Quality</h4>
+                    <p>Total spend, hire history, and account age. Veteran clients mean reliable payment.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-weight">25%</div>
+                    <h4>Budget Fairness</h4>
+                    <p>Compared against market rates from 180K+ real jobs in your skill category.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-weight">20%</div>
+                    <h4>Competition Level</h4>
+                    <p>Proposal count, existing hires, and invite signals. Less competition = better odds.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-weight">15%</div>
+                    <h4>Client Activity</h4>
+                    <p>When the client last viewed, how many they're interviewing. Active = serious.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-weight">10%</div>
+                    <h4>Red Flags</h4>
+                    <p>New accounts with zero spend, lowball budgets, stale listings. Deductions that matter.</p>
+                </div>
+                <div class="feature-card highlight">
+                    <div class="feature-weight">A-F</div>
+                    <h4>Clear Grades</h4>
+                    <p>A (80+), B (65-79), C (50-64), D (35-49), F (below 35). Green, yellow, or red at a glance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="waitlist" class="waitlist">
+        <div class="container">
+            <div class="waitlist-card">
+                <h2>Get Early Access</h2>
+                <p>Join the waitlist for launch-day access. Free tier includes 5 scores/day.</p>
+                <form id="waitlist-form" class="waitlist-form">
+                    <input type="email" id="waitlist-email" placeholder="you@example.com" required>
+                    <button type="submit" class="btn btn-primary">Join Waitlist</button>
+                </form>
+                <p id="waitlist-message" class="waitlist-message"></p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Upwork Job Scorer. Built for freelancers who value their time.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
